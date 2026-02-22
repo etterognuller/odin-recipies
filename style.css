@@ -1,0 +1,95 @@
+html {
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgba( 170, 100, 0, 0.2);
+}
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+h1{
+    text-align: center;
+    background-color: rgba( 170, 100, 0, 0.2);
+    padding: 10px;
+}
+img {
+    display: block;
+    width: 300px; 
+    margin: auto;
+    border: groove;
+}
+.link-list {
+display: inline-block;
+margin: auto;
+
+}
+#link-one, #link-two, #link-three {
+padding: 5px;
+margin: 5px;
+}
+#link-one:hover
+{
+    display: inline-block;
+    background-color: rgba(235, 210, 10, 0.5);
+    color: white;
+    font-size: 22px;
+}
+
+#link-two:hover {
+display: inline-block;
+background-color:rgba( 170, 100, 0, 0.8);
+color:white;
+font-size: 22px;
+}
+
+#link-three:hover {
+display: inline-block;
+background-color: rgba(235, 50, 0, 0.8);
+color: white;
+font-size: 22px;
+}
+.back {
+    font-size: 18px;
+    background-color:rgba( 170, 100, 0, 0.2)
+}
+.back:hover {
+background-color: lightsteelblue;
+}
+p {
+    margin-left: 10px;
+}
+.desc,.ingr,.steps {
+    margin-left: 30px;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: -5px
+}
+.rec-ele-one, .rec-ele-two,.rec-ele-three {
+    display: block;
+    font-weight: 700;
+}
+.ingr-list li:hover
+{display: inline-block;
+    padding:10px;
+font-size: 20px;
+font-weight: 700;
+} 
+.ingr-list {
+    display: inline-block;
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+.step-list {
+    display: inline-block;
+    margin-bottom: -10px;
+}
+.step-list li:hover {
+    display: inline-block;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.later {
+    font-style: italic;
+}
